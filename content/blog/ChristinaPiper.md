@@ -22,7 +22,7 @@ tags:
 
   
 # summary for main page
-summary: "Frauen und Geld? Erfolgreiche Frauen in der Geschichte? Lange Zeit wurde genau das ignoriert. Doch es gab sie, über Jahrtausende hinweg, erfolgreiche Unternehmerinnnen. Die schwedisches Gräfin Christina Piper (1673–1752) war eine davon."
+summary: "Frauen und Geld? Erfolgreiche Frauen in der Geschichte? Lange Zeit wurde genau das ignoriert. Doch es gab sie, über Jahrtausende hinweg, erfolgreiche Unternehmerinnnen. Die schwedische Gräfin Christina Piper (1673–1752) war eine davon."
 
 # post type
 type: "post"
