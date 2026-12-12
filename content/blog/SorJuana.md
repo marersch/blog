@@ -77,5 +77,17 @@ Doch sie lebt weiter und gilt heute als Ikone Mexikos. Seit 1993 wird jährlich 
 - Sor Juana Inés de la Cruz. 1991. Die Antwort an Schwester Philothea. Frankfurt am Main: Verlag Neue Kritik.
 
 
+.
+
+
+*Verwandte Beiträge:*
+- [Mit dem Buch in den Tod](https://www.erinnermich.eu/blog/porete/)
+- [Grenzsprengerin](https://www.erinnermich.eu/blog/hildegard/)
+- [Gewissensfreiheit](https://www.erinnermich.eu/blog/pascal/)
+- [Mystische Lieder & Liebe](https://www.erinnermich.eu/blog/hadewijch/)
+- [Nonnen-Samurai-Herrscherin](https://www.erinnermich.eu/blog/hojomasako/)
+- [Nonne in Soldatenkleidung](https://www.erinnermich.eu/blog/magdalenatold/)
+
+
 
 

@@ -7,7 +7,7 @@ draft: false
 image: "images/post/zaeunemann.jpg"
 
 # meta description
-description: "Sidonia Hedwig Zäunemann. Ebenbürtigkeit der Geschlechter. Dichterkrone. Gesellschaftskritik. Ehe als patriarchales Werkzeug. Literatur Herstory."
+description: "Sidonia Hedwig Zäunemann. Ebenbürtigkeit der Geschlechter. Dichterkrone. Gesellschaftskritik. Ehe als patriarchales Werkzeug. Literatur Herstory. Männerbereiche."
 
 # taxonomies
 categories:
@@ -74,7 +74,7 @@ Ihr Leben nahm ein frühes, abruptes Ende. Während eines Ausritts stürzte sie 
 
 .
 
-*Verwandter Beitrag:*
+*Verwandte Beiträge:*
 - [Gekrönte Dichterin](https://www.erinnermich.eu/blog/vonziegler_dichterkrone/)
 - [Weltweisheit für Frauenzimmer](https://www.erinnermich.eu/blog/unzer_dichterkrone/)
 - [Gewissensfreiheit](https://www.erinnermich.eu/blog/pascal/)

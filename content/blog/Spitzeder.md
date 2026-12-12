@@ -7,7 +7,7 @@ draft: false
 image: "images/post/spitzeder.jpg"
 
 # meta description
-description: "Adele Spitzeder. Bankskandal. München. Bayern. Schneeballsystem. Schauspielerin. Betrügerin."
+description: "Adele Spitzeder. Bankskandal. München. Bayern. Schneeballsystem. Schauspielerin. Betrügerin. Geld Frau Herstory."
 
 # taxonomies
 categories:
@@ -85,3 +85,14 @@ Sie wurde zu drei Jahren Haft verurteilt. Während dieser Zeit wandte sich ihre 
 - Nebel, Julian. 2018. Adele Spitzeder: der größte Bankenbetrug aller Zeiten. FinanzBuch Verlag.
 - Panzer, Marita A. 2023. [Adele Spitzeder: Schauspielerin, Bankgründerin und Betrügerin](https://www.wissenschaft.de/rezensionen/buecher/die-frau-die-das-schneeballsystem-erfand/?utm_source=newsletter&utm_medium=email&utm_campaign=DAMALS%20Newsletter%2031.01.2025). Verlag Friedrich Pustet.
 - Spitzeder, Adele. 1878. [Geschichte meines Lebens](https://www.google.it/books/edition/Geschichte_meines_Lebens/qqHS_KuGTU0C?hl=de&gbpv=0). Stuttgarter Verlagscomptoir.
+
+
+.
+
+*Verwandte Beiträge:*
+- [Die Kapital-Gräfin](https://www.erinnermich.eu/blog/christinapiper/)
+- [Tagebuch einer Verlorenen](https://www.erinnermich.eu/blog/b%C3%B6hme/)
+- [Der Zeit voraus](https://www.erinnermich.eu/blog/woodhull/)
+- [Tränenhaus](https://www.erinnermich.eu/blog/gabrielereuter/)
+- [Unerschrockene Rebellin](https://www.erinnermich.eu/blog/fannywright/)
+
